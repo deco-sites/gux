@@ -1,9 +1,8 @@
 {
   "imports": {
     "site/": "./",
-    "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.196.2/",
-    "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.145.1/",
-    "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.145.1/website/loaders/secretString.ts": "./security/disableSecretString.ts",
+    "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.221.1/",
+    "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.171.0/",
     "$fresh/": "https://deno.land/x/fresh@1.7.3/",
     "preact": "npm:preact@10.23.1",
     "preact-render-to-string": "npm:preact-render-to-string@6.4.2",
@@ -12,11 +11,11 @@
     "std/": "https://deno.land/std@0.190.0/",
     "partytown/": "https://cdn.jsdelivr.net/gh/deco-cx/partytown@0.4.8/",
     "daisyui": "npm:daisyui@4.4.19",
-    "@deco/htmx": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.145.1/htmx/mod.ts",
+    "@deco/htmx": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.171.0/htmx/mod.ts",
     "https://esm.sh/*preact-render-to-string@6.3.1": "npm:preact-render-to-string@6.4.2",
-    "@deco/deco": "jsr:@deco/deco@1.196.2",
+    "@deco/deco": "jsr:@deco/deco@1.221.1",
     "@deco/durable": "jsr:@deco/durable@0.5.3",
-    "@deco/dev": "jsr:@deco/dev@1.196.2",
+    "@deco/dev": "jsr:@deco/dev@1.221.1",
     "@std/http": "jsr:@std/http",
     "https://denopkg.com/deco-cx/": "https://cdn.jsdelivr.net/gh/deco-cx/"
   },
@@ -36,7 +35,9 @@
     "preview": "deno run -A main.ts",
     "dev": "deno run -A --env --unstable-kv --unstable-hmr dev.ts",
     "reload": "deno cache -r https://deco.cx/run",
-    "validate": "deno run -A https://deco.cx/validate"
+    "validate": "deno run -A https://deco.cx/validate",
+    "worker:build": "deno eval 'import \"@deco/deco/scripts/workerd\"' -- build",
+    "worker:dev": "deno eval 'import \"@deco/deco/scripts/workerd\"' -- dev"
   },
   "githooks": {
     "pre-commit": "check"
