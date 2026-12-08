@@ -4,6 +4,7 @@
 
 import * as $$$$$$$$$$$0 from "./apps/deco/htmx.ts";
 import * as $$$$$$$$$$$1 from "./apps/site.ts";
+import * as $$$$$$8 from "./sections/Cache/PageCache.tsx";
 import * as $$$$$$0 from "./sections/Footer.tsx";
 import * as $$$$$$1 from "./sections/Header.tsx";
 import * as $$$$$$2 from "./sections/Header2.tsx";
@@ -15,6 +16,7 @@ import * as $$$$$$7 from "./sections/Theme/Theme.tsx";
 
 const manifest = {
   "sections": {
+    "site/sections/Cache/PageCache.tsx": $$$$$$8,
     "site/sections/Footer.tsx": $$$$$$0,
     "site/sections/Header.tsx": $$$$$$1,
     "site/sections/Header2.tsx": $$$$$$2,
