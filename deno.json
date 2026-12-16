@@ -1,8 +1,8 @@
 {
   "imports": {
     "site/": "./",
-    "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.221.1/",
-    "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.171.0/",
+    "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.224.0/",
+    "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.173.0/",
     "$fresh/": "https://deno.land/x/fresh@1.7.3/",
     "preact": "npm:preact@10.23.1",
     "preact-render-to-string": "npm:preact-render-to-string@6.4.2",
@@ -11,11 +11,11 @@
     "std/": "https://deno.land/std@0.190.0/",
     "partytown/": "https://cdn.jsdelivr.net/gh/deco-cx/partytown@0.4.8/",
     "daisyui": "npm:daisyui@4.4.19",
-    "@deco/htmx": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.171.0/htmx/mod.ts",
+    "@deco/htmx": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.173.0/htmx/mod.ts",
     "https://esm.sh/*preact-render-to-string@6.3.1": "npm:preact-render-to-string@6.4.2",
-    "@deco/deco": "jsr:@deco/deco@1.221.1",
+    "@deco/deco": "jsr:@deco/deco@1.224.0",
     "@deco/durable": "jsr:@deco/durable@0.5.3",
-    "@deco/dev": "jsr:@deco/dev@1.221.1",
+    "@deco/dev": "jsr:@deco/dev@1.224.0",
     "@std/http": "jsr:@std/http",
     "https://denopkg.com/deco-cx/": "https://cdn.jsdelivr.net/gh/deco-cx/"
   },
